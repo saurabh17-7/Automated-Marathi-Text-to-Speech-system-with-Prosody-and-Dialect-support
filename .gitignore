@@ -5,3 +5,5 @@ __pycache__/
 *.wav
 marathi_human_model/
 tts_30k_output/
+__pycache__/
+*.pyc
